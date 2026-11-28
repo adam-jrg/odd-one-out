@@ -47,6 +47,8 @@ npm run build     # production build
    ```
 4. Open the `https://<your-project>.vercel.app` link on the host computer and click **Create a room**.
 
+This project is connected to GitHub, so every push to `main` deploys to production automatically. Pushes to other branches get their own preview URLs.
+
 ## How it works
 
 - **Server-authoritative:** Every action is a POST to `/api/rooms/[code]/action`. The pure game engine in `lib/game/engine.ts` validates it.
